@@ -1,0 +1,196 @@
+@charset "UTF-8";
+/* ===========================
+   Home Content iframe 样式
+   被 home-content.html 引用
+   =========================== */
+
+/* 全局基础 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  cursor: url(../assets/items/cursor.png), auto;
+}
+
+a, button, [role="button"] {
+  cursor: url(../assets/items/select.png), pointer;
+}
+
+body {
+  font-family: "MS PGothic", "Unifont", sans-serif;
+  font-size: 12px;
+  line-height: 1.6;
+  padding: 16px;
+  /* change: tiled background only for home-content area */
+  background-image: url("../assets/images/content-backgrand.jpg");
+  background-size: 180px 300px;
+  background-repeat: repeat;
+  background-position: top left;
+  color: #3b2b2b;
+}
+
+a {
+  color: #d46493;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ========== 网格布局 ========== */
+.home-grid {
+  display: grid;
+  /* 划分为 3 列：左、中、右。你可以微调 fr 的比例来控制各列宽度 */
+  grid-template-columns: 1fr 1fr 1.2fr;
+  /* 划分为 3 行：自动适应内容高度 */
+  grid-template-rows: auto 150px 150px;
+  gap: 5px; /* 统一的区块间距 */
+  width: 100%;
+
+  /* 核心魔法：用名字拼出参考图的排版 */
+  grid-template-areas:
+    "announce announce gif1"
+    "png      picture  gif2"
+    "png      text     text";
+}
+
+/* ========== 1. 公告栏 ========== */
+.announce-bar {
+  grid-area: announce; /* 对应 grid-template-areas 里的名字 */
+
+  /* 下方保留你原有的样式 */
+  background-image: url("../assets/images/announce.jpg");
+  background-size: cover;
+  background-position: center;
+  border: 1px solid #e8879c;
+  border-radius: 8px;
+  padding: 12px 16px;
+  position: relative;
+  z-index: 2;
+}
+
+/* .announce-bar h3, li 等子元素样式保持不变 */
+.announce-bar h3 {
+  font-size: 14px;
+  color: #c44569;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+}
+
+.announce-bar .announce-list {
+  list-style: none;
+  font-size: 11px;
+  color: #5a3e4b;
+}
+
+.announce-bar .announce-list li {
+  padding: 3px 0;
+  border-bottom: 1px dashed #e8a0b4;
+}
+
+.announce-bar .announce-list li:last-child {
+  border-bottom: none;
+}
+
+.announce-bar .announce-list .date {
+  color: #c44569;
+  font-weight: bold;
+  margin-right: 4px;
+}
+
+/* ========== 2. gif 动图区 (通用外观) ========== */
+.gif-area {
+  background: linear-gradient(135deg, #c5b3e6, #d4c4f0);
+  border: 1px solid #a08cc4;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* 如果拆分后觉得太高，可以适当减小这里的 min-height */
+  min-height: 100px;
+}
+
+.gif-area img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 分别为两个 gif 分配网格位置 */
+.gif-area-1 {
+  grid-area: gif1;
+}
+
+.gif-area-2 {
+  grid-area: gif2;
+}
+
+/* ========== 3. 图片展示区 (居中浮动) ========== */
+.center-image {
+  grid-area: picture;
+  background: #fff;
+  border: 3px solid #5daf5b;
+  border-radius: 6px;
+  padding: 6px;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.center-image img {
+  border-radius: 4px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ========== 4. png 图片区 ========== */
+.png-area {
+  grid-area: png;
+
+  /* 修改：去掉固定的 width: 200px，让网格区域自动决定它的宽度 */
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.png-area img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* ========== 5. 文字区 ========== */
+.text-area {
+  grid-area: text;
+
+  /* 保留你原有的样式 */
+  background-image: url("../assets/images/note.jpg");
+  background-size: cover;
+  background-position: center;
+  border: 1px solid #e8879c;
+  border-radius: 8px;
+  padding: 12px 16px;
+  color: #5a3e4b;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.text-area h3 {
+  font-size: 14px;
+  color: #c44569;
+  margin-bottom: 6px;
+}

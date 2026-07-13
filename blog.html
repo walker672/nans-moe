@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - NNNullptr</title>
+  <link rel="icon" href="assets/items/favicon.png">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/blog.css">
+</head>
+<body>
+
+  <!-- 模块: 页面顶部导航（与主页共享） -->
+  <nav class="">
+    <ul class="links">
+      <li><a href="sitemap.html">Sitemap</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li class="active"><a href="blog.html">Blog</a></li>
+      <li><a href="logs.html">Logs</a></li>
+      <li><a href="works.html">Works</a></li>
+      <li><a href="archive.html">Archive</a></li>
+      <li><a href="friends.html">Friends</a></li>
+      <li><a href="guestbook.html">Guestbook</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- 模块: 页面主体（左侧 Profile + 右侧博客内容） -->
+  <main>
+    <!-- left column（与主页共享） -->
+    <div class="left-col profile">
+
+      <h1>NNNullptr's Blog&copy;</h1>
+
+      <div class="general-about">
+        <div class="profile-pic">
+          <img class="pfp-fallback" src="assets/images/pfp.png" alt="profile picture">
+        </div>
+        <div id="about">
+          <p><b>\(@^0^@)/</b> <span class="online">ONLINE!</span></p>
+          <p><b>Math student building</b></p>
+          <p><b>creative tech.</b>
+        </div>
+
+        <div id="left-tape">
+          <img src="assets/items/L30.png" alt="tape">
+        </div>
+
+        <div id="hosparkle">
+          <img src="assets/items/favicon.png" alt="star">
+        </div>
+
+        <div class="profile-note">
+          ----------------这里是南的个人网站，记录日常与创作。喜欢音乐、手工，正在学习数学和编程。感谢你的来访 ♥
+        </div>
+      </div>
+
+      <!-- 社交联系方式 -->
+      <div class="contact">
+        <div class="heading">
+          <h4></h4>
+        </div>
+        <div class="inner">
+          <div class="appset">
+            <div class="appfix">
+              <a href="https://space.bilibili.com/178072589" target="_blank" title="Bilibili">
+                <div class="app"><div class="appblack">
+                  <img src="assets/icons/bilibili.png" alt="bilibili" width="50">
+                </div></div>
+              </a>
+            </div>
+            <div class="appfix">
+              <a href="https://github.com/NNNullptr" target="_blank" title="GitHub">
+                <div class="app"><div class="appblack">
+                  <img src="assets/icons/github.jpg" alt="github" width="50">
+                </div></div>
+              </a>
+            </div>
+            <div class="appfix">
+              <a href="https://x.com/NNNullptr" target="_blank" title="Twitter">
+                <div class="app"><div class="appblack">
+                  <img src="assets/icons/twitter.jpg" alt="twitter" width="50">
+                </div></div>
+              </a>
+            </div>
+            <div class="appfix">
+              <a href="https://www.instagram.com/nnnullptr" target="_blank" title="Instagram">
+                <div class="app"><div class="appblack">
+                  <img src="assets/icons/instagram.jpg" alt="instagram" width="50">
+                </div></div>
+              </a>
+            </div>
+          </div>
+          <div class="appset">
+            <div class="appfix">
+              <a href="https://xhslink.com/m/4wHMfsaxnnq" target="_blank" title="小红书">
+                <div class="app"><div class="appblack">
+                  <img src="assets/icons/xiaohongshu.jpg" alt="小红书" width="50">
+                </div></div>
+              </a>
+            </div>
+            <div class="appfix">
+              <a href="https://youtube.com/@nnnullptr" target="_blank" title="YouTube">
+                <div class="app"><div class="appblack">
+                  <img src="assets/icons/youtube.jpg" alt="youtube" width="50">
+                </div></div>
+              </a>
+            </div>
+            <div class="appfix">
+              <a href="https://v.douyin.com/5f5JN6lk3SM/" target="_blank" title="抖音">
+                <div class="app"><div class="appblack">
+                  <img src="assets/icons/douyin.jpg" alt="douyin" width="50">
+                </div></div>
+              </a>
+            </div>
+            <div class="appfix">
+              <a href="https://www.tiktok.com/@nnnullptr?is_from_webapp=1&sender_device=pc" target="_blank" title="TikTok">
+                <div class="app"><div class="appblack">
+                  <img src="assets/icons/tiktok.jpg" alt="tiktok" width="50">
+                </div></div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- footer -->
+      <footer>
+        <div id="footer-pic"></div>
+        <div>
+          <img class="footrimg" src="assets/items/restamp.webp" alt="stamp" width="55">
+          <p>本网站图片素材均来源于网络，有任何问题请联系我删除</p>
+          <p><a href="#"></a></p>
+        </div>
+      </footer>
+    </div>
+
+    <!-- right column: 博客内容区 -->
+    <div class="col right">
+
+      <!-- ========== Hero Section ========== -->
+      <div class="blog-hero">
+        <div class="blog-hero-inner">
+          <h2 class="blog-hero-title">Archives</h2>
+          <p class="blog-hero-sub">记录开发与日常，一些碎碎念和技术笔记。</p>
+          <div class="blog-hero-deco">
+            <span class="hero-dot"></span>
+            <span class="hero-line"></span>
+            <span class="hero-dot"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ========== 博客主体: 文章列表 + 侧边栏 ========== -->
+      <div class="blog-body">
+
+        <!-- 文章列表区 -->
+        <div class="blog-list" id="blogList">
+          <!-- JS 动态渲染 -->
+        </div>
+
+        <!-- 右侧边栏 -->
+        <aside class="blog-sidebar">
+
+          <!-- 搜索框 -->
+          <div class="sidebar-block">
+            <div class="sidebar-heading">
+              <h4>Search</h4>
+            </div>
+            <div class="sidebar-inner">
+              <div class="search-box">
+                <input type="text" placeholder="搜索文章..." class="search-input" id="searchInput">
+                <button class="search-btn" id="searchBtn">GO</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 标签云 -->
+          <div class="sidebar-block">
+            <div class="sidebar-heading">
+              <h4>Tags</h4>
+            </div>
+            <div class="sidebar-inner">
+              <div class="tag-cloud" id="tagCloud">
+                <!-- JS 动态渲染 -->
+              </div>
+            </div>
+          </div>
+
+          <!-- 按月归档 -->
+          <div class="sidebar-block">
+            <div class="sidebar-heading">
+              <h4>Archive</h4>
+            </div>
+            <div class="sidebar-inner">
+              <ul class="archive-list" id="archiveList">
+                <!-- JS 动态渲染 -->
+              </ul>
+            </div>
+          </div>
+
+        </aside>
+      </div>
+
+      <!-- ========== 分页 ========== -->
+      <div class="blog-pagination">
+        <button class="page-btn" disabled>&laquo; Prev</button>
+        <span class="page-indicator">
+          <span class="page-current">1</span> / <span class="page-total">1</span>
+        </span>
+        <button class="page-btn">Next &raquo;</button>
+      </div>
+
+    </div><!-- end .col.right -->
+
+  </main>
+
+  <!-- ========== API 客户端 + 数据层 ========== -->
+  <script src="js/api.js"></script>
+  <script src="js/posts-data.js"></script>
+
+  <!-- ========== 渲染脚本 ========== -->
+  <script>
+    /* ==============================================
+       工具函数
+       ============================================== */
+
+    /**
+     * Debounce: 延迟执行，连续触发时只执行最后一次
+     * @param {Function} fn
+     * @param {number} ms - 延迟毫秒数
+     */
+    function debounce(fn, ms) {
+      let timer;
+      return function (...args) {
+        clearTimeout(timer);
+        timer = setTimeout(() => fn.apply(this, args), ms);
+      };
+    }
+
+    /**
+     * HTML 转义，防止 XSS
+     */
+    function escapeHtml(str) {
+      const div = document.createElement("div");
+      div.textContent = str;
+      return div.innerHTML;
+    }
+
+    /**
+     * 在文本中高亮关键词
+     * @param {string} text - 原始文本
+     * @param {string} keyword - 要高亮的关键词
+     * @returns {string} 含 <mark> 的 HTML
+     */
+    function highlightText(text, keyword) {
+      if (!keyword) return escapeHtml(text);
+      // 转义正则特殊字符
+      const escaped = keyword.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const regex = new RegExp(`(${escaped})`, "gi");
+      return escapeHtml(text).replace(regex, '<mark class="search-highlight">$1</mark>');
+    }
+
+
+    /* ==============================================
+       渲染: 文章卡片
+       ============================================== */
+    function renderPosts(data, keyword) {
+      const container = document.getElementById("blogList");
+      container.innerHTML = "";
+      const kw = (keyword || "").trim();
+
+      // ---- 无结果: 显示空状态 ----
+      if (data.length === 0) {
+        container.innerHTML = `
+          <div class="search-empty">
+            <div class="search-empty-icon">( &middot;_&middot; )?</div>
+            <h3>未找到相关碎片</h3>
+            <p>换个关键词试试？也许那篇文章正躲在另一个次元里。</p>
+            <button class="search-clear-btn" id="clearSearchBtn">清除搜索</button>
+          </div>
+        `;
+        // 清除按钮事件
+        const clearBtn = document.getElementById("clearSearchBtn");
+        if (clearBtn) {
+          clearBtn.addEventListener("click", () => {
+            const input = document.getElementById("searchInput");
+            input.value = "";
+            input.dispatchEvent(new Event("input"));
+            input.focus();
+          });
+        }
+        return;
+      }
+
+      // ---- 搜索结果统计 ----
+      if (kw) {
+        const countEl = document.createElement("div");
+        countEl.className = "search-result-count";
+        countEl.innerHTML = `找到 <strong>${data.length}</strong> 篇与 "<strong>${escapeHtml(kw)}</strong>" 相关的文章`;
+        container.appendChild(countEl);
+      }
+
+      // ---- 渲染卡片 ----
+      data.forEach((post, i) => {
+        const card = document.createElement("article");
+        card.className = "post-card";
+        card.style.animationDelay = `${i * 0.08}s`;
+
+        // 高亮标题、摘要、标签
+        const titleHtml = highlightText(post.title, kw);
+        const excerptHtml = highlightText(post.excerpt, kw);
+        const tagsHtml = post.tags
+          .map(t => `<span class="post-tag">${highlightText(t, kw)}</span>`)
+          .join("");
+
+        card.innerHTML = `
+          <a href="post.html?id=${post.id}" class="post-cover">
+            <img src="${post.cover}" alt="${escapeHtml(post.title)}" loading="lazy">
+          </a>
+          <div class="post-info">
+            <div class="post-meta">
+              <time>${post.date}</time>
+              <div class="post-tags">${tagsHtml}</div>
+            </div>
+            <h3 class="post-title"><a href="post.html?id=${post.id}">${titleHtml}</a></h3>
+            <p class="post-excerpt">${excerptHtml}</p>
+            <a href="post.html?id=${post.id}" class="post-readmore">Read more &rarr;</a>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+
+    /* ==============================================
+       渲染: 标签云
+       ============================================== */
+    function renderTags(data) {
+      const allTags = {};
+      data.forEach(p => p.tags.forEach(t => { allTags[t] = (allTags[t] || 0) + 1; }));
+      const cloud = document.getElementById("tagCloud");
+      cloud.innerHTML = "";
+      Object.entries(allTags).forEach(([tag, count]) => {
+        const el = document.createElement("span");
+        el.className = "cloud-tag";
+        el.textContent = `${tag} (${count})`;
+        el.title = `${count} 篇`;
+        // 点击标签 → 填入搜索框并触发搜索
+        el.addEventListener("click", () => {
+          const input = document.getElementById("searchInput");
+          input.value = tag;
+          input.dispatchEvent(new Event("input"));
+          input.focus();
+        });
+        cloud.appendChild(el);
+      });
+    }
+
+
+    /* ==============================================
+       渲染: 按月归档
+       ============================================== */
+    function renderArchive(data) {
+      const months = {};
+      data.forEach(p => {
+        const ym = p.date.slice(0, 7);
+        months[ym] = (months[ym] || 0) + 1;
+      });
+      const list = document.getElementById("archiveList");
+      list.innerHTML = "";
+      Object.entries(months)
+        .sort((a, b) => b[0].localeCompare(a[0]))
+        .forEach(([ym, count]) => {
+          const li = document.createElement("li");
+          li.innerHTML = `<a href="#">${ym}</a> <span class="archive-count">(${count})</span>`;
+          list.appendChild(li);
+        });
+    }
+
+
+    /* ==============================================
+       搜索引擎
+       ============================================== */
+
+    /**
+     * 多维度搜索: 匹配 title / excerpt / tags
+     * @param {string} keyword
+     * @returns {Array} 匹配的文章数组
+     */
+    function searchPosts(keyword) {
+      const kw = keyword.trim().toLowerCase();
+      if (!kw) return postsData;
+
+      return postsData.filter(post => {
+        const inTitle   = post.title.toLowerCase().includes(kw);
+        const inExcerpt = post.excerpt.toLowerCase().includes(kw);
+        const inTags    = post.tags.some(t => t.toLowerCase().includes(kw));
+        return inTitle || inExcerpt || inTags;
+      });
+    }
+
+    /**
+     * 执行搜索并重新渲染列表
+     */
+    function performSearch() {
+      const input = document.getElementById("searchInput");
+      const kw = input.value.trim();
+      const results = searchPosts(kw);
+      renderPosts(results, kw);
+    }
+
+
+    /* ==============================================
+       初始化
+       ============================================== */
+    document.addEventListener("DOMContentLoaded", async () => {
+      // 从 API 加载文章数据
+      await loadPostsData();
+      // 初始渲染
+      renderPosts(postsData);
+      renderTags(postsData);
+      renderArchive(postsData);
+
+      // 搜索框: input 事件 + 防抖 180ms
+      const searchInput = document.getElementById("searchInput");
+      searchInput.addEventListener("input", debounce(performSearch, 180));
+
+      // GO 按钮: 立即搜索
+      const searchBtn = document.getElementById("searchBtn");
+      searchBtn.addEventListener("click", performSearch);
+
+      // 回车键: 立即搜索
+      searchInput.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          performSearch();
+        }
+      });
+    });
+  </script>
+  <script src="js/mobile-sidebar.js"></script>
+</body>
+</html>

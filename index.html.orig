@@ -1,0 +1,508 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NNNullptr
+  </title>
+  <link rel="icon" href="assets/items/favicon.png">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+  <!-- 修改: 修复中文内容与模块注释编码 -->
+  <!-- 模块: 页面顶部导航 -->
+  <!-- navigation -->
+  <nav class="">
+    <ul class="links">
+      <li><a href="sitemap.html">Sitemap</a></li>
+      <li class="active"><a href="index.html">Home</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="logs.html">Logs</a></li>
+      <li><a href="works.html">Works</a></li>
+      <li><a href="archive.html">Archive</a></li>
+      <li><a href="friends.html">Friends</a></li>
+      <li><a href="guestbook.html">Guestbook</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- 模块: 页面主体（左侧 Profile + 右侧内容） -->
+  <main>
+    <!-- left column -->
+    <div class="left-col profile">
+
+      <!-- 模块: Profile 标题 -->
+      <!-- profile title -->
+      <h1>NNNullptr's Blog&copy;</h1>
+
+      <!-- 模块: Profile 基础信息 -->
+      <!-- general about section -->
+      <div class="general-about">
+        <div class="profile-pic">
+          <img class="pfp-fallback" src="assets/images/pfp.png" alt="profile picture">
+        </div>
+        <div id="about">
+          <p><b>\(@^0^@)/</b> <span class="online">ONLINE!</span></p>
+          <p><b>Math student building</b></p>
+          <p><b>creative tech.</b>
+        </div>
+
+        <!-- decorative tape -->
+        <div id="left-tape">
+          <img src="assets/items/L30.png" alt="tape">
+        </div>
+
+        <!-- decorative sparkle -->
+        <div id="hosparkle">
+          <img src="assets/items/favicon.png" alt="star">
+        </div>
+
+        <!-- 修改: Profile 区域文本框（可设置背景图） -->
+        <div class="profile-note">
+          ----------------这里是南的个人网站，记录日常与创作。喜欢音乐、手工，正在学习数学和编程。感谢你的来访 ♥
+        </div>
+      </div>
+
+      <!-- mood 已移至 left-col 外部，使其悬浮在左右栏上方 -->
+
+      <!-- 模块: 社交联系方式 -->
+      <!-- contact section -->
+      <div class="contact">
+        <div class="heading">
+          <h4></h4>
+        </div>
+        <div class="inner">
+          <div class="appset">
+            <div class="appfix">
+              <a href="https://space.bilibili.com/178072589" target="_blank" title="Bilibili">
+                <div class="app">
+                  <div class="appblack">
+                    <img src="assets/icons/bilibili.png" alt="bilibili" width="50">
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="appfix">
+              <a href="https://github.com/NNNullptr" target="_blank" title="GitHub">
+                <div class="app">
+                  <div class="appblack">
+                    <img src="assets/icons/github.jpg" alt="github" width="50">
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="appfix">
+              <a href="https://x.com/NNNullptr" target="_blank" title="Twitter">
+                <div class="app">
+                  <div class="appblack">
+                    <img src="assets/icons/twitter.jpg" alt="twitter" width="50">
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="appfix">
+              <a href="https://www.instagram.com/nnnullptr" target="_blank" title="Instagram">
+                <div class="app">
+                  <div class="appblack">
+                    <img src="assets/icons/instagram.jpg" alt="instagram" width="50">
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="appset">
+            <div class="appfix">
+              <a href="https://xhslink.com/m/4wHMfsaxnnq" target="_blank" title="小红书">
+                <div class="app">
+                  <div class="appblack">
+                    <img src="assets/icons/xiaohongshu.jpg" alt="小红书" width="50">
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="appfix">
+              <a href="https://youtube.com/@nnnullptr" target="_blank" title="YouTube">
+                <div class="app">
+                  <div class="appblack">
+                    <img src="assets/icons/youtube.jpg" alt="youtube" width="50">
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="appfix">
+              <a href="https://v.douyin.com/5f5JN6lk3SM/" target="_blank" title="抖音">
+                <div class="app">
+                  <div class="appblack">
+                    <img src="assets/icons/douyin.jpg" alt="douyin" width="50">
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="appfix">
+              <a href="https://www.tiktok.com/@nnnullptr?is_from_webapp=1&sender_device=pc" target="_blank" title="TikTok">
+                <div class="app">
+                  <div class="appblack">
+                    <img src="assets/icons/tiktok.jpg" alt="tiktok" width="50">
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- footer -->
+      <footer>
+        <div id="footer-pic"></div>
+        <div>
+          <img class="footrimg" src="assets/items/restamp.webp" alt="stamp" width="55">
+          <p>本网站图片素材均来源于网络，有任何问题请联系我删除</p>
+          <p><a href="#"></a></p>
+        </div>
+      </footer>
+
+      <!-- smoker decoration -->
+      <div id="smoker">
+        <img src="assets/gifs/smoker.gif" alt="" height="200">
+      </div>
+    </div>
+
+    <!-- 模块: Mood 渐变文字（悬浮在左右栏上方） -->
+    <div class="mood">信号接收中——ぽっぴぽっぴ</div>
+
+    <!-- right column -->
+    <div class="col right">
+
+      <!-- 1. 顶端展示图 + 动图 -->
+      <div class="top-banner">
+        <img src="assets/images/banner.jpg" alt="banner" class="banner-img" loading="lazy">
+      </div>
+
+      <!-- 上半区域: iPod + 主内容 flex 布局 -->
+      <div class="table-section columnflex">
+
+        <!-- 2. iPod 播放器 -->
+        <div class="mipodmain">
+          <div class="mipodbar">
+            <img src="assets/images/player.png" width="165" loading="lazy" alt="ipod bar">
+          </div>
+
+          <!-- 3. 专辑封面 -->
+          <div class="songbox">
+            <p class="songboxp">1 of 1</p>
+            <div class="mipodalbum">
+              <img src="assets/images/album_cover.jpg" alt="album cover">
+              <p>
+                曲名 <br>
+                艺术家 <br>
+                专辑名...
+              </p>
+            </div>
+          </div>
+
+          <!-- 13. 音乐播放器代码 -->
+          <div id="musicplayer">
+            <div class="songtitlebox">
+              <div class="songtitle"></div>
+            </div>
+            <div class="seeking mseeking">
+              <div class="current-time">0:00</div>
+              <input type="range" min="1" max="100" value="0" class="seek_slider" onchange="seekTo()">
+              <div class="total-duration">0:00</div>
+            </div>
+            <audio id="music" src=""></audio>
+          </div>
+
+          <div class="controls">
+            <div class="playpause-track" onclick="playpauseTrack()">
+              <i class="fas fa-play">▶</i>
+            </div>
+            <div class="playpause-track" onclick="playpauseTrack()">
+              <i class="fas fa-pause">
+                <img src="assets/items/pause.png" height="10" class="mpausebtn" alt="pause">
+              </i>
+            </div>
+          </div>
+        </div>
+
+        <!-- 主内容 iframe 区域 -->
+        <div class="table-section mtable-section">
+          <div class="inner">
+            <iframe name="mainbox" id="mainframe" class="mainbox" allowtransparency="true" loading="lazy"></iframe>
+          </div>
+          <script>
+            document.addEventListener("DOMContentLoaded", () => {
+              const frame = document.querySelector("#mainframe");
+
+              function resizeHomeFrame() {
+                if (!frame || !frame.contentDocument) return;
+
+                if (window.matchMedia("(max-width: 767px)").matches) {
+                  const doc = frame.contentDocument.documentElement;
+                  frame.style.height = `${doc.scrollHeight}px`;
+                } else {
+                  frame.style.height = "";
+                }
+              }
+
+              if ((frame && !frame.src) || frame.src.endsWith("about:blank")) {
+                frame.src = "home-content.html";
+              }
+
+              if (frame) {
+                frame.addEventListener("load", resizeHomeFrame);
+                window.addEventListener("resize", resizeHomeFrame);
+              }
+            });
+          </script>
+        </div>
+
+        <!-- 6. 绿色胶带装饰 (定位在 iframe 右上角) -->
+        <div id="myellowtape">
+          <img src="assets/items/D06.png" loading="lazy" alt="green checkered tape">
+        </div>
+
+        <!-- 7. 鱼板装饰 (定位在 banner/iPod/iframe 交汇处) -->
+        <div id="mexclm">
+          <img src="assets/items/F23.png" loading="lazy" alt="narutomaki sticker">
+        </div>
+      </div>
+
+      <!-- 9. Updates (动态同步 posts-data.js 最新 3 篇) -->
+      <div class="blog-preview">
+        <div class="heading">
+          <h4>Updates</h4>
+        </div>
+        <div id="home-updates">
+          <!-- JS 动态渲染 -->
+        </div>
+        <!-- 5. 悬浮人物装饰 (定位在 Updates 右侧) -->
+        <div id="mclip">
+          <img src="assets/images/clip.webp" loading="lazy" alt="a clip">
+        </div>
+      </div>
+
+      <!-- 9b. Gallery (动态同步 works-data.js 作品缩略图) -->
+      <div class="gallery-section">
+        <div class="heading">
+          <h4>Gallery</h4>
+        </div>
+        <div class="inner gallery-inner">
+          <div class="gallery-grid" id="home-gallery">
+            <!-- JS 动态渲染 -->
+          </div>
+        </div>
+      </div>
+
+      <!-- 10. Chat Box 留言板 (读取 guestbook-data.js, 显示最新 5 条) -->
+      <div class="friends" id="comments">
+        <div class="heading">
+          <h4>Chat Box</h4>
+        </div>
+        <div class="inner">
+          <div id="chatbox-mini" class="chatbox-mini">
+            <!-- JS 动态渲染 -->
+          </div>
+          <div class="chatbox-more">
+            <a href="guestbook.html" class="chatbox-more-link">查看全部留言 →</a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end .col.right -->
+
+  </main>
+
+  <!-- makeshift responsive script -->
+  <script>
+    // Target resolution: 1280x598
+    function adjustZoom() {
+      // 修复: 禁用整体缩放，保持 1:1，避免页面整体变小
+      document.body.style.zoom = 1;
+    }
+    adjustZoom();
+    window.addEventListener('resize', adjustZoom);
+  </script>
+
+
+  <!-- 音乐播放器脚本 -->
+  <script>
+    let track_name = document.querySelector(".songtitle");
+    let playpause_btn = document.querySelector(".playpause-track");
+    let seek_slider = document.querySelector(".seek_slider");
+    let curr_time = document.querySelector(".current-time");
+    let total_duration = document.querySelector(".total-duration");
+
+    let track_index = 0;
+    let isPlaying = false;
+    let updateTimer;
+    let curr_track = document.getElementById("music");
+
+    // 音乐列表 - 在这里添加你的音乐
+    let track_list = [
+      {
+        name: "Tatara",
+        path: "assets/music/Tatara.mp3",
+      },
+      {
+        name: "Blash",
+        path: "assets/music/Blush.mp3",
+      },
+    ];
+
+    function loadTrack(idx) {
+      clearInterval(updateTimer);
+      resetValues();
+      curr_track.src = track_list[idx].path;
+      curr_track.load();
+      if (track_name) track_name.textContent = track_list[idx].name;
+      updateTimer = setInterval(seekUpdate, 1000);
+      curr_track.addEventListener("ended", nextTrack);
+    }
+
+    function resetValues() {
+      if (curr_time) curr_time.textContent = "0:00";
+      if (total_duration) total_duration.textContent = "0:00";
+      if (seek_slider) seek_slider.value = 0;
+    }
+
+    function playpauseTrack() {
+      if (!isPlaying) playTrack();
+      else pauseTrack();
+    }
+
+    function playTrack() {
+      curr_track.play();
+      isPlaying = true;
+    }
+
+    function pauseTrack() {
+      curr_track.pause();
+      isPlaying = false;
+    }
+
+    function nextTrack() {
+      if (track_index < track_list.length - 1) track_index++;
+      else track_index = 0;
+      loadTrack(track_index);
+      playTrack();
+    }
+
+    function seekTo() {
+      let seekto = curr_track.duration * (seek_slider.value / 100);
+      curr_track.currentTime = seekto;
+    }
+
+    function seekUpdate() {
+      let seekPosition = 0;
+      if (!isNaN(curr_track.duration)) {
+        seekPosition = curr_track.currentTime * (100 / curr_track.duration);
+        seek_slider.value = seekPosition;
+        let currentMinutes = Math.floor(curr_track.currentTime / 60);
+        let currentSeconds = Math.floor(curr_track.currentTime - currentMinutes * 60);
+        let durationMinutes = Math.floor(curr_track.duration / 60);
+        let durationSeconds = Math.floor(curr_track.duration - durationMinutes * 60);
+        if (currentSeconds < 10) currentSeconds = "0" + currentSeconds;
+        if (durationSeconds < 10) durationSeconds = "0" + durationSeconds;
+        curr_time.textContent = currentMinutes + ":" + currentSeconds;
+        total_duration.textContent = durationMinutes + ":" + durationSeconds;
+      }
+    }
+
+    if (track_list[0].path) loadTrack(track_index);
+  </script>
+
+  <!-- API 客户端 + 数据层 -->
+  <script src="js/api.js?v=2.0"></script>
+  <script src="js/posts-data.js?v=2.0"></script>
+  <script src="js/works-data.js?v=2.0"></script>
+  <script src="js/guestbook-data.js?v=2.0"></script>
+
+  <!-- 主页动态同步逻辑 -->
+  <script>
+    document.addEventListener("DOMContentLoaded", async function () {
+
+      // 并行加载所有数据
+      await Promise.all([
+        loadPostsData(),
+        loadWorksData(),
+        fetchMessages(5).then(function (msgs) { window._homeMessages = msgs; })
+      ]);
+
+      /* ========== 1. Updates: 最新 3 篇博客 ========== */
+      (function renderUpdates() {
+        var container = document.getElementById("home-updates");
+        if (!container) return;
+
+        var latest = postsData.slice(0, 3);
+        if (latest.length === 0) {
+          container.innerHTML = '<div class="blog-child" style="text-align:center;color:#bba3ad;padding:16px;">暂无更新</div>';
+          return;
+        }
+
+        container.innerHTML = latest.map(function (post, i) {
+          var title = post.title.replace(/</g, "&lt;").replace(/>/g, "&gt;");
+          if (title.length > 28) title = title.slice(0, 28) + "...";
+          var date = post.date.replace(/-/g, "").slice(2);
+          var tag = (post.tags && post.tags[0]) ? post.tags[0] : "";
+          var isLast = (i === latest.length - 1) ? ' style="border-radius:0 0 10px 10px;"' : '';
+          return '<div class="blog-child"' + isLast + '>'
+            + '<div class="blog-content">'
+            + '<b>' + date + '</b> '
+            + (tag ? '<span class="update-tag">' + tag.replace(/</g, "&lt;") + '</span> ' : '')
+            + '<a href="post.html?id=' + post.id + '" class="update-link">' + title + '</a>'
+            + '</div>'
+            + '</div>';
+        }).join("");
+      })();
+
+      /* ========== 2. Gallery: works-data.js 缩略图 ========== */
+      (function renderGallery() {
+        var container = document.getElementById("home-gallery");
+        if (!container) return;
+
+        var items = worksData.slice(0, 6);
+        if (items.length === 0) return;
+
+        container.innerHTML = items.map(function (work) {
+          return '<a href="works.html" class="gallery-thumb">'
+            + '<img src="' + work.image + '" alt="' + work.title.replace(/"/g, '&quot;') + '" loading="lazy">'
+            + '</a>';
+        }).join("");
+      })();
+
+      /* ========== 3. Chatbox: 最新 5 条留言 ========== */
+      (function renderChatbox() {
+        var container = document.getElementById("chatbox-mini");
+        if (!container) return;
+
+        var messages = window._homeMessages || [];
+        if (messages.length === 0) {
+          container.innerHTML = '<p style="text-align:center;color:#bba3ad;padding:20px;font-size:12px;">还没有留言~</p>';
+          return;
+        }
+
+        container.innerHTML = messages.map(function (msg) {
+          var name = msg.user.name.replace(/</g, "&lt;").replace(/>/g, "&gt;");
+          var text = msg.content.replace(/</g, "&lt;").replace(/>/g, "&gt;");
+          if (text.length > 60) text = text.slice(0, 60) + "...";
+          return '<div class="chatbox-item">'
+            + '<img class="chatbox-item-avatar" src="' + msg.user.avatar + '" alt="" onerror="this.src=\'assets/images/pfp.png\'">'
+            + '<div class="chatbox-item-body">'
+            + '<span class="chatbox-item-name">' + name + '</span>'
+            + '<span class="chatbox-item-text">' + text + '</span>'
+            + '</div>'
+            + '<time class="chatbox-item-date">' + msg.date + '</time>'
+            + '</div>';
+        }).join("");
+      })();
+
+    });
+  </script>
+
+  <script src="js/mobile-sidebar.js?v=1.0"></script>
+
+</body>
+</html>

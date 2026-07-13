@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="pageTitle">文章 - NNNullptr</title>
+  <link rel="icon" href="assets/items/favicon.png">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/post.css">
+
+  <!-- marked.js —— Markdown 解析 -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+
+  <!-- ========== 阅读进度条 ========== -->
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <!-- 模块: 页面顶部导航（与主页共享） -->
+  <nav class="">
+    <ul class="links">
+      <li><a href="sitemap.html">Sitemap</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li class="active"><a href="blog.html">Blog</a></li>
+      <li><a href="logs.html">Logs</a></li>
+      <li><a href="works.html">Works</a></li>
+      <li><a href="archive.html">Archive</a></li>
+      <li><a href="friends.html">Friends</a></li>
+      <li><a href="guestbook.html">Guestbook</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- 模块: 页面主体 -->
+  <main>
+    <!-- left column（与主页共享） -->
+    <div class="left-col profile">
+
+      <h1>NNNullptr's Blog&copy;</h1>
+
+      <div class="general-about">
+        <div class="profile-pic">
+          <img class="pfp-fallback" src="assets/images/pfp.png" alt="profile picture">
+        </div>
+        <div id="about">
+          <p><b>\(@^0^@)/</b> <span class="online">ONLINE!</span></p>
+          <p><b>Math student building</b></p>
+          <p><b>creative tech.</b>
+        </div>
+
+        <div id="left-tape">
+          <img src="assets/items/L30.png" alt="tape">
+        </div>
+
+        <div id="hosparkle">
+          <img src="assets/items/favicon.png" alt="star">
+        </div>
+
+        <div class="profile-note">
+          ----------------这里是南的个人网站，记录日常与创作。喜欢音乐、手工，正在学习数学和编程。感谢你的来访 ♥
+        </div>
+      </div>
+
+      <!-- 社交联系方式 -->
+      <div class="contact">
+        <div class="heading">
+          <h4></h4>
+        </div>
+        <div class="inner">
+          <div class="appset">
+            <div class="appfix">
+              <a href="https://space.bilibili.com/178072589" target="_blank" title="Bilibili"><div class="app"><div class="appblack">
+                <img src="assets/icons/bilibili.png" alt="bilibili" width="50">
+              </div></div></a>
+            </div>
+            <div class="appfix">
+              <a href="https://github.com/NNNullptr" target="_blank" title="GitHub"><div class="app"><div class="appblack">
+                <img src="assets/icons/github.jpg" alt="github" width="50">
+              </div></div></a>
+            </div>
+            <div class="appfix">
+              <a href="https://x.com/NNNullptr" target="_blank" title="Twitter"><div class="app"><div class="appblack">
+                <img src="assets/icons/twitter.jpg" alt="twitter" width="50">
+              </div></div></a>
+            </div>
+            <div class="appfix">
+              <a href="https://www.instagram.com/nnnullptr" target="_blank" title="Instagram"><div class="app"><div class="appblack">
+                <img src="assets/icons/instagram.jpg" alt="instagram" width="50">
+              </div></div></a>
+            </div>
+          </div>
+          <div class="appset">
+            <div class="appfix">
+              <a href="https://xhslink.com/m/4wHMfsaxnnq" target="_blank" title="小红书"><div class="app"><div class="appblack">
+                <img src="assets/icons/xiaohongshu.jpg" alt="小红书" width="50">
+              </div></div></a>
+            </div>
+            <div class="appfix">
+              <a href="https://youtube.com/@nnnullptr" target="_blank" title="YouTube"><div class="app"><div class="appblack">
+                <img src="assets/icons/youtube.jpg" alt="youtube" width="50">
+              </div></div></a>
+            </div>
+            <div class="appfix">
+              <a href="https://v.douyin.com/5f5JN6lk3SM/" target="_blank" title="抖音"><div class="app"><div class="appblack">
+                <img src="assets/icons/douyin.jpg" alt="douyin" width="50">
+              </div></div></a>
+            </div>
+            <div class="appfix">
+              <a href="https://www.tiktok.com/@nnnullptr?is_from_webapp=1&sender_device=pc" target="_blank" title="TikTok"><div class="app"><div class="appblack">
+                <img src="assets/icons/tiktok.jpg" alt="tiktok" width="50">
+              </div></div></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- footer -->
+      <footer>
+        <div id="footer-pic"></div>
+        <div>
+          <img class="footrimg" src="assets/items/restamp.webp" alt="stamp" width="55">
+          <p>本网站图片素材均来源于网络，有任何问题请联系我删除</p>
+          <p><a href="#"></a></p>
+        </div>
+      </footer>
+    </div>
+
+    <!-- right column: 文章内容区 -->
+    <div class="col right">
+
+      <!-- ========== 文章 Header ========== -->
+      <div class="post-header" id="postHeader">
+        <!-- 面包屑导航 -->
+        <nav class="breadcrumb" id="breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="bc-sep">&rsaquo;</span>
+          <a href="blog.html">Blog</a>
+          <span class="bc-sep">&rsaquo;</span>
+          <span class="bc-current" id="bcTitle">Loading...</span>
+        </nav>
+
+        <!-- 封面图 -->
+        <div class="post-hero-cover" id="postCover">
+          <img src="" alt="" id="coverImg">
+        </div>
+
+        <!-- 标题 + 元数据 -->
+        <h1 class="post-main-title" id="postTitle">Loading...</h1>
+        <div class="post-meta-bar">
+          <time id="postDate"></time>
+          <div class="post-meta-tags" id="postTags"></div>
+        </div>
+      </div>
+
+      <!-- ========== 文章主体 + TOC 两栏 ========== -->
+      <div class="post-layout">
+
+        <!-- 文章正文 -->
+        <article class="post-body" id="postBody">
+          <div class="post-content" id="postContent">
+            <!-- marked.js 渲染的 HTML -->
+          </div>
+        </article>
+
+        <!-- 侧边 TOC 目录 -->
+        <aside class="post-toc" id="postToc">
+          <div class="toc-heading">
+            <h4>Contents</h4>
+          </div>
+          <div class="toc-inner">
+            <ul class="toc-list" id="tocList">
+              <!-- JS 动态生成 -->
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+      <!-- ========== 上一篇 / 下一篇 ========== -->
+      <div class="post-nav" id="postNav">
+        <a class="post-nav-card post-nav-prev" id="navPrev" href="#">
+          <span class="nav-label">&laquo; 上一篇</span>
+          <span class="nav-title" id="navPrevTitle"></span>
+        </a>
+        <a class="post-nav-card post-nav-next" id="navNext" href="#">
+          <span class="nav-label">下一篇 &raquo;</span>
+          <span class="nav-title" id="navNextTitle"></span>
+        </a>
+      </div>
+
+    </div><!-- end .col.right -->
+
+    <!-- ========== 404 文章未找到 (默认隐藏) ========== -->
+    <div class="post-404" id="post404" style="display:none;">
+      <div class="post-404-inner">
+        <div class="post-404-icon">?_?</div>
+        <h2>404 - 文章未找到</h2>
+        <p>你要找的文章似乎不存在，也许它搬走了，也许它还没出生。</p>
+        <div class="post-404-actions">
+          <a href="blog.html" class="btn-404">返回博客列表</a>
+          <a href="index.html" class="btn-404 btn-404-alt">回到主页</a>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ========== API 客户端 + 数据层 ========== -->
+  <script src="js/api.js"></script>
+  <script src="js/posts-data.js"></script>
+
+  <!-- ========== 页面逻辑 ========== -->
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      // ---- 1. 解析 URL 参数 ----
+      const params = new URLSearchParams(window.location.search);
+      const postId = params.get("id");
+
+      if (!postId) return show404();
+
+      const post = await getPostById(postId);
+      if (!post) return show404();
+
+      // ---- 2. 渲染文章 ----
+      renderPost(post);
+      renderTOC();
+      await renderNavigation(postId);
+      initReadingProgress();
+      initCodeCopyButtons();
+      initTocScrollSpy();
+    });
+
+    /* =============================================
+       渲染文章内容
+       ============================================= */
+    function renderPost(post) {
+      // 页面标题
+      document.getElementById("pageTitle").textContent = post.title + " - NNNullptr";
+
+      // 面包屑
+      document.getElementById("bcTitle").textContent = post.title;
+
+      // 封面
+      const coverImg = document.getElementById("coverImg");
+      coverImg.src = post.cover;
+      coverImg.alt = post.title;
+
+      // 标题
+      document.getElementById("postTitle").textContent = post.title;
+
+      // 日期
+      document.getElementById("postDate").textContent = post.date;
+
+      // 标签
+      const tagsEl = document.getElementById("postTags");
+      tagsEl.innerHTML = post.tags.map(t =>
+        `<span class="pm-tag">${t}</span>`
+      ).join("");
+
+      // 正文: Markdown → HTML
+      const renderer = new marked.Renderer();
+
+      // 自定义图片渲染: 支持图片说明文字
+      renderer.image = function(token) {
+        const href = token.href || "";
+        const title = token.title || "";
+        const text = token.text || "";
+        // 如果下一行是斜体文字(图片说明), marked 会自动处理
+        return `<figure class="post-figure">
+          <img src="${href}" alt="${text}" loading="lazy">
+          ${text ? `<figcaption>${text}</figcaption>` : ""}
+        </figure>`;
+      };
+
+      marked.setOptions({
+        renderer: renderer,
+        gfm: true,
+        breaks: true
+      });
+
+      document.getElementById("postContent").innerHTML = marked.parse(post.body);
+    }
+
+    /* =============================================
+       生成 TOC 目录
+       ============================================= */
+    function renderTOC() {
+      const headings = document.querySelectorAll(
+        "#postContent h2, #postContent h3"
+      );
+      const tocList = document.getElementById("tocList");
+      tocList.innerHTML = "";
+
+      if (headings.length === 0) {
+        document.getElementById("postToc").style.display = "none";
+        return;
+      }
+
+      headings.forEach((h, i) => {
+        // 给标题添加锚点 ID
+        const slug = "heading-" + i;
+        h.id = slug;
+
+        const li = document.createElement("li");
+        li.className = h.tagName === "H3" ? "toc-item toc-h3" : "toc-item toc-h2";
+        li.innerHTML = `<a href="#${slug}" class="toc-link">${h.textContent}</a>`;
+        tocList.appendChild(li);
+      });
+    }
+
+    /* =============================================
+       TOC 滚动高亮
+       ============================================= */
+    function initTocScrollSpy() {
+      const tocLinks = document.querySelectorAll(".toc-link");
+      if (!tocLinks.length) return;
+
+      // 使用右栏作为滚动容器
+      const scrollContainer = document.querySelector(".col.right");
+      if (!scrollContainer) return;
+
+      const headingIds = Array.from(tocLinks).map(a =>
+        a.getAttribute("href").slice(1)
+      );
+
+      scrollContainer.addEventListener("scroll", () => {
+        let currentId = "";
+        const offset = 80;
+
+        for (const id of headingIds) {
+          const el = document.getElementById(id);
+          if (!el) continue;
+          const rect = el.getBoundingClientRect();
+          // 判断相对于右栏的位置
+          if (rect.top <= offset + 60) {
+            currentId = id;
+          }
+        }
+
+        tocLinks.forEach(link => {
+          link.classList.toggle(
+            "toc-active",
+            link.getAttribute("href") === "#" + currentId
+          );
+        });
+      }, { passive: true });
+
+      // TOC 点击平滑滚动
+      tocLinks.forEach(link => {
+        link.addEventListener("click", (e) => {
+          e.preventDefault();
+          const targetId = link.getAttribute("href").slice(1);
+          const targetEl = document.getElementById(targetId);
+          if (targetEl) {
+            targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+    }
+
+    /* =============================================
+       上一篇 / 下一篇
+       ============================================= */
+    async function renderNavigation(currentId) {
+      const { prev, next } = await getAdjacentPosts(currentId);
+      const navPrev = document.getElementById("navPrev");
+      const navNext = document.getElementById("navNext");
+
+      if (prev) {
+        navPrev.href = `post.html?id=${prev.id}`;
+        document.getElementById("navPrevTitle").textContent = prev.title;
+      } else {
+        navPrev.classList.add("nav-disabled");
+      }
+
+      if (next) {
+        navNext.href = `post.html?id=${next.id}`;
+        document.getElementById("navNextTitle").textContent = next.title;
+      } else {
+        navNext.classList.add("nav-disabled");
+      }
+    }
+
+    /* =============================================
+       阅读进度条
+       ============================================= */
+    function initReadingProgress() {
+      const bar = document.getElementById("readingProgress");
+      const rightCol = document.querySelector(".col.right");
+      if (!rightCol) return;
+
+      // 监听右栏滚动（右栏是滚动容器）
+      rightCol.addEventListener("scroll", () => {
+        const scrollTop = rightCol.scrollTop;
+        const scrollHeight = rightCol.scrollHeight - rightCol.clientHeight;
+        const pct = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+        bar.style.width = pct + "%";
+      }, { passive: true });
+
+      // 同时监听 window scroll（移动端可能用 body 滚动）
+      window.addEventListener("scroll", () => {
+        const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+        const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+        bar.style.width = Math.max(pct, parseFloat(bar.style.width) || 0) + "%";
+      }, { passive: true });
+    }
+
+    /* =============================================
+       代码块: 复制按钮 + 语言标签
+       ============================================= */
+    function initCodeCopyButtons() {
+      document.querySelectorAll("#postContent pre").forEach(pre => {
+        const codeEl = pre.querySelector("code");
+        if (!codeEl) return;
+
+        // 包裹容器
+        const wrapper = document.createElement("div");
+        wrapper.className = "code-block";
+        pre.parentNode.insertBefore(wrapper, pre);
+        wrapper.appendChild(pre);
+
+        // 语言标签
+        const langClass = Array.from(codeEl.classList).find(c => c.startsWith("language-"));
+        const lang = langClass ? langClass.replace("language-", "") : "code";
+        const langTag = document.createElement("span");
+        langTag.className = "code-lang";
+        langTag.textContent = lang;
+        wrapper.appendChild(langTag);
+
+        // 复制按钮
+        const copyBtn = document.createElement("button");
+        copyBtn.className = "code-copy-btn";
+        copyBtn.textContent = "Copy";
+        copyBtn.addEventListener("click", () => {
+          navigator.clipboard.writeText(codeEl.textContent).then(() => {
+            copyBtn.textContent = "Copied!";
+            copyBtn.classList.add("copied");
+            setTimeout(() => {
+              copyBtn.textContent = "Copy";
+              copyBtn.classList.remove("copied");
+            }, 2000);
+          });
+        });
+        wrapper.appendChild(copyBtn);
+      });
+    }
+
+    /* =============================================
+       404 处理
+       ============================================= */
+    function show404() {
+      // 隐藏正常内容区
+      const rightCol = document.querySelector(".col.right");
+      if (rightCol) rightCol.style.display = "none";
+
+      // 显示 404
+      document.getElementById("post404").style.display = "flex";
+      document.getElementById("pageTitle").textContent = "404 - NNNullptr";
+    }
+  </script>
+  <script src="js/mobile-sidebar.js"></script>
+</body>
+</html>
